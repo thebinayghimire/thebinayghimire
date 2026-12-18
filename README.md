@@ -1,148 +1,189 @@
-<!-- Upload this README.md and the assets folder to the public repository thebinayghimire/thebinayghimire. -->
-
 <a name="profile-top"></a>
 
 <p align="center">
-  <img src="./assets/header-f01a53c7.svg" width="100%" alt="Binay Ghimire: software design and development, Kathmandu, Nepal" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-light.svg" width="100%" alt="Binay Ghimire — Think, Write, Design, Develop, Teach. Ideas into interfaces. Built with intent." />
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Software engineering in progress. Curiosity always on.</strong><br />
-  I build to understand how things work, then keep working until they make sense to use.
+  <strong>Developer &amp; builder in Kathmandu, Nepal.</strong><br />
+  I turn real problems — a school election, a Nepali PDF that will not convert, documents that need guarding —<br />
+  into software people can actually use.
 </p>
 
 <p align="center">
-  <a href="https://github.com/thebinayghimire?tab=repositories"><img src="./assets/browse-projects.svg" width="190" height="44" alt="Browse my public projects" /></a>
-  &nbsp;
-  <a href="mailto:binayire@gmail.com"><img src="./assets/get-in-touch.svg" width="170" height="44" alt="Get in touch by email" /></a>
-</p>
-
-<p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; / &nbsp;
-  <a href="#in-progress">In progress</a>
+  <a href="https://binayghimire.com.np"><strong>binayghimire.com.np</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#selected-work">Selected work</a>
+  &nbsp;·&nbsp;
+  <a href="#toolkit">Toolkit</a>
+  &nbsp;·&nbsp;
+  <a href="#the-proof">The proof</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:binayire@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/thebinayghimire/">Instagram</a>
 </p>
 
 ---
 
-## A little context
+Final-year **BSc (Hons) IT Computing** student at **The British College, Kathmandu**, building
+**web applications, websites, and automation** — twelve commissions in the register so far,
+five of them open to read. My work lives where useful software meets considered interfaces:
+bilingual Nepali products, permission-aware systems, and tools that quietly run without me.
 
-I'm **Binay**, an IT computing student at **The British College, Kathmandu**, working toward a career in software engineering.
-
-My interests sit where **useful software, clear interfaces, and practical infrastructure** meet. I enjoy turning everyday problems into applications and understanding the systems underneath them: how data moves, where it lives, and what happens when something fails.
-
-- **Building:** web applications, practical utilities, and project prototypes.
-- **Exploring:** backend development, databases, Linux, and deployment.
-- **Paying attention to:** readable code, thoughtful UI, and understandable behavior.
-- **Long-term direction:** becoming a software engineer who can take an idea from first sketch to a reliable product.
+> **Originality over imitation. Substance over decoration.**
+> Every visual element earns its place; every system has to survive contact with real users.
 
 ---
 
 ## Selected work
 
-A selection of projects I've worked on, from coursework to independent prototypes. Scope and maturity vary by project.
-
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>01 / Document portal</h3>
-<p><strong>Exploring controlled access to office documents.</strong></p>
-<p>A portal project centered on authentication, document browsing, and in-page previews. Design considerations include permissions, watermarking, and audit history.</p>
-<p><sub>PROJECT IN DEVELOPMENT · ACCESS CONTROL · DOCUMENT WORKFLOWS</sub></p>
+
+### 01 — Elite Grand School Voting Portal
+
+A school election platform with student authentication, anonymous ballots, and an administration dashboard.
+
+<sub>NODE.JS · EXPRESS · SQLITE</sub><br />
+**[Inspect the source →](https://github.com/thebinayghimire/voting-portal)**
+
 </td>
 <td width="50%" valign="top">
-<h3>02 / EV booking prototype</h3>
-<p><strong>Making local travel easier to browse and book.</strong></p>
-<p>A booking concept bringing together routes, pricing, date selection, and multilingual interfaces, with attention to the customer and administrator experience.</p>
-<p><sub>PROTOTYPE · BOOKING FLOWS · INTERFACE DESIGN</sub></p>
+
+### 02 — NepaliDocX
+
+Converting Nepali PDFs into editable Word documents, with legacy-font repair, Unicode conversion, and OCR workflows.
+
+<sub>NEXT.JS · FASTAPI · PYTHON · IN DEVELOPMENT</sub><br />
+**[See it in the register →](https://binayghimire.com.np)**
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>03 / Personal notes app</h3>
-<p><strong>A simpler way to capture and retrieve ideas.</strong></p>
-<p>A personal web app project exploring direct note URLs, search, tags, pinned notes, and Markdown import and export.</p>
-<p><sub>PERSONAL PROJECT · WEB APPLICATION · KNOWLEDGE ORGANIZATION</sub></p>
+
+### 03 — SSDC Document Vault
+
+A document library with permission-based access, version history, audit records, and private storage integration.
+
+<sub>DJANGO · POSTGRESQL · GOOGLE DRIVE</sub><br />
+**[Inspect the source →](https://github.com/thebinayghimire/SSDC-Document-Vault)**
+
 </td>
 <td width="50%" valign="top">
-<h3>04 / Java Turtle Graphics</h3>
-<p><strong>Turning text commands into drawings.</strong></p>
-<p>A Java coursework project using object-oriented programming for drawing commands, input validation, and saving and loading work.</p>
-<p><sub>COURSEWORK · JAVA · OOP · INPUT HANDLING</sub></p>
+
+### 04 — Arghakhanchi Mill &amp; Supadeurali Suppliers
+
+A bilingual website for a Nepali grocery business, bringing its local products, story, and contact information together.
+
+<sub>NEXT.JS · TAILWIND CSS · NEXT-INTL</sub><br />
+**[See it in the register →](https://binayghimire.com.np)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 — Automatic IPO Applier
+
+MeroShare application automation with account workflows, duplicate checks, dry-run support, and notification summaries.
+
+<sub>PYTHON · REQUESTS · YAML</sub><br />
+**[See it in the register →](https://binayghimire.com.np)**
+
+</td>
+<td width="50%" valign="top">
+
+### 06 — eKantipur Scraping Tasks
+
+Python scripts that collect and extract content from eKantipur for structured, repeatable data gathering.
+
+<sub>PYTHON · WEB SCRAPING</sub><br />
+**[Inspect the source →](https://github.com/thebinayghimire/eKantipur-Scrapping-Tasks)**
+
 </td>
 </tr>
 </table>
 
-<p align="right"><a href="https://github.com/thebinayghimire?tab=repositories"><strong>Explore my public repositories →</strong></a></p>
+<p align="right">
+  <a href="https://binayghimire.com.np"><strong>All twelve commissions, in the register →</strong></a>
+</p>
 
-### Explore the code
-
-Public repositories you can browse now:
-
-- **[Python projects](https://github.com/thebinayghimire/L4-Sem1-Final-Python-Projects)** — a console Formula 1 timing board prototype and a university chatbot.
-- **[Weekly programming exercises](https://github.com/thebinayghimire/L4-Sem1-FOCP-Portfolio-Tasks-by-Binay-Ghimire)** — coursework and practice from weeks 2–8.
-- **[Personal website source](https://github.com/thebinayghimire/binayisred.github.io)** — the code behind my personal site.
+Also open to read: the **[Elite Grand School website](https://github.com/thebinayghimire/elite-grand-school)**
+(Next.js, deployed via GitHub Pages) and **[Logbook](https://github.com/thebinayghimire/logbook)**,
+a single-file dashboard for commit history and contribution rhythm.
 
 ---
 
 ## Toolkit
 
-Technologies I've used in coursework and personal projects. I'm continuing to deepen my understanding of each.
+Proven in the work above — not a wishlist.
 
-| Area | Technologies |
+| Area | Set in |
 | :--- | :--- |
-| **Programming** | Python · Java · C++ · JavaScript |
-| **Web** | HTML · CSS · Flask |
-| **Data & databases** | SQL · Oracle APEX · PL/SQL · pandas · NumPy |
-| **Tools & systems** | Git · GitHub · Linux · Docker · VS Code |
+| **Languages** | Python · JavaScript · TypeScript · PHP |
+| **Frameworks &amp; runtimes** | Next.js / React · Node.js / Express · Django · FastAPI |
+| **Data** | PostgreSQL · MySQL · SQLite |
+| **Craft** | Web scraping · OCR &amp; Unicode conversion · i18n (English / नेपाली) · Motion &amp; interface design |
 
 ---
 
-## In progress
+## How I work
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<strong>01 &nbsp; Build</strong>
-<p>Connect interfaces, application logic, and storage into complete, useful workflows.</p>
-</td>
-<td width="33%" valign="top">
-<strong>02 &nbsp; Understand</strong>
-<p>Go deeper into object-oriented design, backend behavior, and database decisions.</p>
-</td>
-<td width="33%" valign="top">
-<strong>03 &nbsp; Deploy</strong>
-<p>Learn how Linux, containers, and networking turn local applications into accessible services.</p>
-</td>
-</tr>
-</table>
+**THINK** — understand the problem and who it serves, before choosing tools.
+**WRITE** — say it plainly first; if the idea cannot survive a sentence, it will not survive a build.
+**DESIGN** — typography, hierarchy, and motion with a purpose. Nothing decorative without a job.
+**DEVELOP** — build the core workflow, test the edges, name what is unverified.
+**TEACH** — leave the system understandable for the next person who opens it.
 
 ---
 
-## How I approach a project
+## The proof
 
-**Understand the problem.** Define who the application serves and what it needs to do.  
-**Build a working version.** Start with the core workflow and make its behavior clear.  
-**Test the edges.** Look at invalid input, failure states, and the assumptions behind the code.  
-**Refine the experience.** Improve the structure, documentation, and interface as the project develops.
+- **Certificate of Appreciation — Elite Grand School**, for designing and developing the
+  Election Voting Portal for the school election of 20 May 2026.
+- **Build with Codex — GeeksforGeeks × OpenAI**, certificate of completion for building a project with Codex.
+- **Coding Star — Codingal** (Grade 12), top 10 percentile in Coding &amp; Technology aptitude, accredited by STEM.org.
+
+<p align="right">
+  <a href="https://binayghimire.com.np/certifications"><strong>The originals, in The Proof →</strong></a>
+</p>
+
+---
+
+## Nepal, explored
+
+**34 of 77 districts** documented so far — Kapilvastu is home, Kathmandu is temporary home.
+The same curiosity that maps a country builds the software: go and see how things actually work.
 
 <details>
 <summary><strong>Away from the editor</strong></summary>
 <br />
 
-Manchester United, Formula 1, music, and an ongoing interest in visual design. I like the details that make something feel considered, whether it's an interface, a poster, or a well-built tool.
+Drawn to green hills. Manchester United at heart. Formula 1, music, and an eye for the
+details that make something feel considered — an interface, a poster, or a well-built tool.
 
 </details>
 
 ---
 
 <p align="center">
-  <strong>Useful ideas. Thoughtful interfaces. Better engineering.</strong><br />
-  <sub>Learning in public, one project at a time.</sub>
+  <strong>Do what excites.</strong><br />
+  <sub>An idea starts with a conversation — tell me what needs building.</sub>
 </p>
 
 <p align="center">
-  <a href="mailto:binayire@gmail.com">Let's talk</a> &nbsp; / &nbsp;
-  <a href="https://github.com/thebinayghimire">@thebinayghimire</a> &nbsp; / &nbsp;
+  <a href="https://binayghimire.com.np"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:binayire@gmail.com">binayire@gmail.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/thebinayghimire">@thebinayghimire</a>
+  &nbsp;·&nbsp;
   <a href="#profile-top">Back to top ↑</a>
 </p>
