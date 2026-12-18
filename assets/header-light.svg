@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Binay Ghimire — Developer and Builder, Kathmandu, Nepal</title>
+  <desc id="desc">Think. Write. Design. Develop. Teach. Ideas into interfaces. Built with intent.</desc>
+  <style>
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+    .word { opacity: 0; animation: rise 1s cubic-bezier(.22,1,.36,1) forwards; }
+    .w1{animation-delay:.15s} .w2{animation-delay:.45s} .w3{animation-delay:.75s} .w4{animation-delay:1.05s} .w5{animation-delay:1.35s}
+    .fade { opacity:0; animation: fade 1.2s ease 1.7s forwards; }
+    .dot { transform-origin: 1032px 318px; animation: pulse 2.6s ease-in-out 2s infinite; }
+    @keyframes rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fade { to { opacity:1; } }
+    @keyframes pulse { 0%,100% { transform:scale(1); } 50% { transform:scale(1.45); } }
+    @media (prefers-reduced-motion: reduce) { .word,.fade { opacity:1; animation:none; } .dot { animation:none; } }
+  </style>
+  <rect width="1200" height="440" fill="#F4EDE0"/>
+  <rect x="0" y="0" width="14" height="440" fill="#D63C22"/>
+  <line x1="64" y1="62" x2="1136" y2="62" stroke="#D8CBB2" stroke-width="1"/>
+  <text class="sans" x="64" y="42" font-size="15" font-weight="700" letter-spacing="3.5" fill="#171310">BINAY GHIMIRE</text>
+  <text class="sans" x="1136" y="42" text-anchor="end" font-size="13" font-weight="600" letter-spacing="2.5" fill="#6E6252">KATHMANDU, NEPAL</text>
+
+  <g class="sans" font-size="76" font-weight="800" letter-spacing="-2.5" fill="#171310">
+    <text class="word w1" x="60" y="168">THINK<tspan fill="#D63C22"> ·</tspan></text>
+    <text class="word w2" x="368" y="168">WRITE<tspan fill="#D63C22"> ·</tspan></text>
+    <text class="word w3" x="690" y="168">DESIGN</text>
+    <text class="word w4" x="60" y="258">DEVELOP<tspan fill="#D63C22"> ·</tspan></text>
+    <text class="word w5" x="498" y="258">TEACH<tspan fill="#D63C22">.</tspan></text>
+  </g>
+
+  <g class="fade sans">
+    <text x="64" y="330" font-size="30" font-weight="650" letter-spacing="-.5" fill="#171310">Ideas into interfaces. <tspan fill="#6E6252">Built with intent.</tspan></text>
+    <text x="64" y="372" font-size="16" font-weight="600" letter-spacing="2.2" fill="#6E6252">WEB APPLICATIONS&#160;&#160;/&#160;&#160;WEBSITES&#160;&#160;/&#160;&#160;AUTOMATION</text>
+  </g>
+
+  <g class="fade sans" text-anchor="end">
+    <text x="1136" y="322" font-size="34" font-weight="800" fill="#171310">12</text>
+    <text x="1136" y="344" font-size="11" font-weight="700" letter-spacing="2" fill="#6E6252">COMMISSIONS</text>
+    <text x="1000" y="322" font-size="34" font-weight="800" fill="#171310">05</text>
+    <text x="1000" y="344" font-size="11" font-weight="700" letter-spacing="2" fill="#6E6252">PUBLIC SOURCE</text>
+  </g>
+  <line x1="64" y1="404" x2="1136" y2="404" stroke="#D8CBB2" stroke-width="1"/>
+</svg>
