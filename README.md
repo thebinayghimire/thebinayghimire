@@ -119,6 +119,15 @@ Also open to read: the **[Elite Grand School website](https://github.com/thebina
 (Next.js, deployed via GitHub Pages) and **[Logbook](https://github.com/thebinayghimire/logbook)**,
 a single-file dashboard for commit history and contribution rhythm.
 
+## Now building
+
+**Baato (बाटो)** — a native Android journey planner for Kathmandu Valley's informal
+public transport, designed bilingual from the first screen (English / नेपाली).
+Currently a working prototype on synthetic demo data while verified transit data,
+street routing, and the backend are built out.
+
+<sub>KOTLIN · JETPACK COMPOSE · MATERIAL 3 · IN DEVELOPMENT</sub>
+
 ---
 
 ## Toolkit
